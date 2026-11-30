@@ -112,3 +112,4 @@ obot-hub-fwbuild |
 | 2026-11-28 | 버그 수정(robot_dog e0458cd): start_hub.bat(localhost:8800) 허브 창 안에서 로봇 개 제어 페이지의 연결 카드·핀 연결 카드가 숨던 문제. 원인 `nested = framed && !isFile`(로봇 자체 사본이 Wi-Fi 창 안에 있을 때만 숨기려던 조건이 localhost 사본까지 잡음) → `&& !onGateway` 추가. tests/page_harness.js `hub` 모드와 시험 1개 추가, web_page.h 재생성, robot_dog 시험 154개 통과. CI가 로봇 개 펌웨어 재빌드(로봇 재업로드 불필요) |
 | 2026-11-30 | smars_web 207324f: lesson.html M0 "③ 바이브코딩이란?"을 프롬프트·컨텍스트·하네스·루프 엔지니어링 개념 소개로 교체, M0 체크리스트 문구 "바이브코딩을 이해하고 프로그램을 실행할 수 있다"로 수정, push(GitHub Pages lecture-SMARS 반영). 허브 서브모듈 포인터 갱신 |
 | 2026-11-30 | smars_web: M0 카드·모듈별 코드 검사표 펼침에 "코드 검사표" 설명 추가, push(GitHub Pages 반영). 허브 서브모듈 포인터 갱신 |
+| 2026-11-30 | smars_web: 시뮬레이션 "내 코드"(바이브코딩 .ino를 브라우저에서 실행해 3D 트윈으로 확인) 구현. **검토 대기** — smars_web 로컬 브랜치 `feat/sim-my-code`(4c372b8)에만 있고 main·원격 미반영, 허브 서브모듈 포인터도 그대로. 자세한 내용은 smars_web/HANDOFF.md "다음 할 일 0" |
