@@ -129,3 +129,4 @@ obot-hub-fwbuild |
 | 2026-12-01 | Otto 시뮬레이션 통합(연결 방식 '시뮬레이션' + 가상 로봇 프로그램 기본 펌웨어/내 코드, 코드 카드는 내 코드일 때만 3D 위) — ottobot master 339d547 push, 허브 서브모듈 갱신·push로 Pages 재배포 |
 | 2026-12-01 | SMARS 시뮬레이션 '내 코드'를 lecture-SMARS main에 push(58b4850, 엔진 시험 ALL PASS), 허브 서브모듈 갱신·push로 Pages 재배포. M3 부저 교재 커밋은 제외(로컬 main a211b07, push 여부 미정) |
 | 2026-12-01 | SMARS M3 부저 교재(끄기 명령 0, 경보 5회 후 끝) push(a211b07, 원래 a7f6a6d), 허브 서브모듈 갱신 |
+| 2026-12-01 | SMARS 3D 라인 센서를 뒤쪽(초음파 반대편)으로 이동, SMARS·Otto 시뮬레이션 프로그램 기본값을 열 때마다 기본 펌웨어로 — smars_web d887248, ottobot b9dcbd6 push, 허브 서브모듈 갱신 |
