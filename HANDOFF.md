@@ -46,12 +46,12 @@
 **[진행 중 — 2026-12-01 저장] 로봇별 "내 코드" 시뮬레이션** (사용자 결정: Otto부터 하나씩, 단계마다 띄워서 확인 / 바이크는 넘어짐 물리 포함)
 - 공용 엔진 원본: `smars_web/twin/web/arduino_sim.js` (브랜치 `feat/sim-my-code`). 로봇 저장소에는 복사본을 넣는다(첫 줄 주석에 원본 표시). 엔진을 고치면 원본 수정 → 복사 → `node smars_web/tools/test_arduino_sim.js`.
 - 로봇별 설정은 `new Sim({ board, libs, robotName, baud, toneWarn, i2c, digital, analog, measure, pins, … })`. 예시는 `ottobot/web/js/ui-code.js`.
-- ✅ SMARS: 코드 실행·멈춤·오류 검사·부저 소리·3D 바닥 칠하기 — main에 push(58b4850), 허브 서브모듈 갱신 → Pages 반영. 로컬 main에는 미결정 M3 부저 교재 커밋(a211b07, 원래 a7f6a6d를 위로 옮김)이 push 안 된 채 남아 있음
+- ✅ SMARS: 코드 실행·멈춤·오류 검사·부저 소리·3D 바닥 칠하기 — main에 push(58b4850), 허브 서브모듈 갱신 → Pages 반영. M3 부저 교재 커밋도 push(a211b07)
 - ✅ Otto: `feat/code-sim`을 master에 합쳐 push(339d547), 허브 서브모듈 갱신 → Pages 반영. 추가 수정(커밋 339d547): 데모 로봇+내 코드를 연결 방식 '시뮬레이션' 하나로 합치고 '가상 로봇 프로그램'(기본 펌웨어 / 내 코드)으로 고름(SMARS와 같은 방식), 코드 카드는 내 코드일 때만 3D 카드 위에 표시
 - ⏭ 로봇 개(다음): ESP32(board 'esp32'), 서보 12개(`ESP32_ISR_Servo` — 엔진에 아직 구현 없음, LIB_DEFS에 헤더만), IMU, `WiFi`/`WebServer`는 흉내만(명령은 시리얼로). 제어 웹 `robot_dog/esp32-robot-dog-code-master/software/robot_control_web/index.html`의 시뮬레이터·관절 모형에 붙인다. robot_dog 하네스 규칙(세션 종료 시 `_workspace/HANDOFF.md` 갱신) 따름
 - ⏭ 바이크: Nano, `ServoTimer2`(조향 A3·구동 D10), 플라이휠 모터 PWM, MPU6050(`Wire`, 엔진에 MPU6050Device 있음) + 역진자 물리, `self-balancing-bike_app/web/twin.js`에 붙인다
 - 확인 서버: `python -m http.server 8811 -d smars_web`(SMARS `twin/smars_console.html`), `python -m http.server 8812 -d ottobot/web`(Otto)
-- 정해야 할 것: SMARS main push 여부(M3 끄기 교재 a7f6a6d), 볼앤빔 저장소 동기화 파일 3개 커밋 여부, 각 시뮬레이션 브랜치를 main/master에 합칠지
+- 정해야 할 것: 볼앤빔 저장소 동기화 파일 3개 커밋 여부, 각 시뮬레이션 브랜치를 main/master에 합칠지
 
 0. 펌웨어 업로드 실물 확인: SMARS CH340이 115200(Uno 부트로더) 업로드 되는지, Otto 30,558B(한도 30,720B, 여유 162B) 부팅, 로봇 개 ESP32 자동 리셋(안 되면 BOOT 버튼)·설정 유지, 바이크(Nano 확인, 부트로더 신형/구형 자동 재시도)·HC-05(D0/D1) 단 채 업로드 가능 여부. GitHub Actions 첫 빌드 결과 확인.
 1. Pages에서 Chrome/Edge로 4대 제어 화면을 열어 보고(BLE·Web Serial 권한 요청), 로봇 개는 로컬 허브로 쓴다.
@@ -128,3 +128,4 @@ obot-hub-fwbuild |
 | 2026-12-01 | 로봇 3대 "내 코드" 시뮬레이션 작업 시작(사용자 결정: Otto부터 하나씩, 바이크는 넘어짐 물리 포함). 공용 엔진 원본 = smars_web `twin/web/arduino_sim.js`(feat/sim-my-code, 미커밋), 각 로봇 저장소에 복사. **Otto 완료(미커밋)**: ottobot `web/js/ui-code.js`·`arduino_sim.js`, ui-twin 직접 모드. 확인 서버 `python -m http.server 8812 -d ottobot/web`. 다음: 로봇 개(ESP32, 서보 12개, WiFi 흉내) → 바이크(MPU6050·역진자 물리) |
 | 2026-12-01 | Otto 시뮬레이션 통합(연결 방식 '시뮬레이션' + 가상 로봇 프로그램 기본 펌웨어/내 코드, 코드 카드는 내 코드일 때만 3D 위) — ottobot master 339d547 push, 허브 서브모듈 갱신·push로 Pages 재배포 |
 | 2026-12-01 | SMARS 시뮬레이션 '내 코드'를 lecture-SMARS main에 push(58b4850, 엔진 시험 ALL PASS), 허브 서브모듈 갱신·push로 Pages 재배포. M3 부저 교재 커밋은 제외(로컬 main a211b07, push 여부 미정) |
+| 2026-12-01 | SMARS M3 부저 교재(끄기 명령 0, 경보 5회 후 끝) push(a211b07, 원래 a7f6a6d), 허브 서브모듈 갱신 |
