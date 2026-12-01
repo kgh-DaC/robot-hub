@@ -47,7 +47,7 @@
 - 공용 엔진 원본: `smars_web/twin/web/arduino_sim.js` (브랜치 `feat/sim-my-code`). 로봇 저장소에는 복사본을 넣는다(첫 줄 주석에 원본 표시). 엔진을 고치면 원본 수정 → 복사 → `node smars_web/tools/test_arduino_sim.js`.
 - 로봇별 설정은 `new Sim({ board, libs, robotName, baud, toneWarn, i2c, digital, analog, measure, pins, … })`. 예시는 `ottobot/web/js/ui-code.js`.
 - ✅ SMARS: 코드 실행·멈춤·오류 검사·부저 소리·3D 바닥 칠하기 — `feat/sim-my-code` 커밋, main 미반영(검토 대기)
-- ✅ Otto: `ottobot` 브랜치 `feat/code-sim` 커밋(master 미반영, push 안 함). 사용자 확인 대기
+- ✅ Otto: `ottobot` 브랜치 `feat/code-sim` 커밋(master 미반영, push 안 함). 사용자 확인 대기. 추가 수정(커밋 339d547): 데모 로봇+내 코드를 연결 방식 '시뮬레이션' 하나로 합치고 '가상 로봇 프로그램'(기본 펌웨어 / 내 코드)으로 고름(SMARS와 같은 방식), 코드 카드는 내 코드일 때만 3D 카드 위에 표시
 - ⏭ 로봇 개(다음): ESP32(board 'esp32'), 서보 12개(`ESP32_ISR_Servo` — 엔진에 아직 구현 없음, LIB_DEFS에 헤더만), IMU, `WiFi`/`WebServer`는 흉내만(명령은 시리얼로). 제어 웹 `robot_dog/esp32-robot-dog-code-master/software/robot_control_web/index.html`의 시뮬레이터·관절 모형에 붙인다. robot_dog 하네스 규칙(세션 종료 시 `_workspace/HANDOFF.md` 갱신) 따름
 - ⏭ 바이크: Nano, `ServoTimer2`(조향 A3·구동 D10), 플라이휠 모터 PWM, MPU6050(`Wire`, 엔진에 MPU6050Device 있음) + 역진자 물리, `self-balancing-bike_app/web/twin.js`에 붙인다
 - 확인 서버: `python -m http.server 8811 -d smars_web`(SMARS `twin/smars_console.html`), `python -m http.server 8812 -d ottobot/web`(Otto)
