@@ -2,7 +2,7 @@
 
 이 문서만 읽고도 다른 계정·새 세션에서 이어서 작업할 수 있게 유지한다. 작업이 끝날 때마다 갱신한다.
 
-마지막 갱신: 2026-11-27 (Otto 핀 연결을 나노 확장 쉴드 그림으로, SMARS 핀 연결 L298P 쉴드 실물 배치)
+마지막 갱신: 2026-12-04 (SMARS·Otto 하드웨어 구조 등각투상 분해도 카드)
 
 ## 1. 한눈에 보기
 - **목표:** 첫 화면을 4칸으로 나눠 로봇 4대(SMARS, Otto, 로봇 개, 셀프 밸런싱 바이크)의 생김새와 동작을 애니메이션으로 보여준다. 로봇을 고르면 기존 제어 웹으로 들어가고, "← 처음으로" 버튼이나 무입력 3분(+경고 15초) 뒤 로봇을 멈추고 첫 화면으로 돌아온다.
@@ -43,6 +43,10 @@
 - **애니메이션은 실제 구현된 동작만** 보여준다(인벤토리 근거 필수).
 
 ## 5. 다음 할 일
+**[2026-12-04] Otto 하드웨어 구조(분해도) 카드** — `ottobot/web` 핀 연결 카드 앞(`js/ui-explode.js`, 번들 재생성). 참고 `ottobot/ref/OttoDIYHumanoidmanual.pdf`. ottobot master d000e32 push, 허브 서브모듈 갱신 완료.
+
+**[2026-12-04] SMARS 하드웨어 구조(분해도) 카드** — `smars_web/twin/smars_console.html` 핀 연결 카드 앞에 추가(등각투상도, 분해↔조립 전환, 부품 11개, 조립 순서, Instructables·Thingiverse 참고). smars_web main c7c3105 push, 허브 서브모듈 갱신 완료. 두 분해도 모두 방향 화살표 없음(사용자 요청).
+
 **[진행 중 — 2026-12-01 저장] 로봇별 "내 코드" 시뮬레이션** (사용자 결정: Otto부터 하나씩, 단계마다 띄워서 확인 / 바이크는 넘어짐 물리 포함)
 - 공용 엔진 원본: `smars_web/twin/web/arduino_sim.js` (브랜치 `feat/sim-my-code`). 로봇 저장소에는 복사본을 넣는다(첫 줄 주석에 원본 표시). 엔진을 고치면 원본 수정 → 복사 → `node smars_web/tools/test_arduino_sim.js`.
 - 로봇별 설정은 `new Sim({ board, libs, robotName, baud, toneWarn, i2c, digital, analog, measure, pins, … })`. 예시는 `ottobot/web/js/ui-code.js`.
