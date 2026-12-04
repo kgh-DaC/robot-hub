@@ -2,7 +2,7 @@
 
 이 문서만 읽고도 다른 계정·새 세션에서 이어서 작업할 수 있게 유지한다. 작업이 끝날 때마다 갱신한다.
 
-마지막 갱신: 2026-12-04 (SMARS·Otto 하드웨어 구조 등각투상 분해도 카드)
+마지막 갱신: 2026-12-04 (SMARS·Otto·로봇 개 하드웨어 구조 등각투상 분해도 카드)
 
 ## 1. 한눈에 보기
 - **목표:** 첫 화면을 4칸으로 나눠 로봇 4대(SMARS, Otto, 로봇 개, 셀프 밸런싱 바이크)의 생김새와 동작을 애니메이션으로 보여준다. 로봇을 고르면 기존 제어 웹으로 들어가고, "← 처음으로" 버튼이나 무입력 3분(+경고 15초) 뒤 로봇을 멈추고 첫 화면으로 돌아온다.
@@ -43,6 +43,8 @@
 - **애니메이션은 실제 구현된 동작만** 보여준다(인벤토리 근거 필수).
 
 ## 5. 다음 할 일
+**[2026-12-04] 로봇 개 하드웨어 구조(분해도) 카드** — `robot_dog` 제어 웹(`esp32-robot-dog-code-master/software/robot_control_web/index.html`) 핀 연결 카드 앞에 추가(별도 `<script>`, `#dogXp`). SMARS·Otto와 같은 방식(등각투상, 분해↔조립, 번호 라벨, 화살표 없음), 왼앞 다리만 분해. `web_page.h` 재생성, 테스트 154개·컴파일 통과. 같은 날 Instructables "ESP32 Small Robot Dog" 사진 기준으로 형태 개선(타원 끝 판·베어링, ALPHA 서보 기어↔어깨 톱니, C자 브래킷, 꺾인 윗다리, 트러스 아랫다리). robot_dog `6bf0b23` push 완료, 허브 서브모듈 갱신. Wi-Fi 경로(로봇이 보내는 페이지) 반영은 펌웨어 업로드 필요.
+
 **[2026-12-04] Otto 하드웨어 구조(분해도) 카드** — `ottobot/web` 핀 연결 카드 앞(`js/ui-explode.js`, 번들 재생성). 참고 `ottobot/ref/OttoDIYHumanoidmanual.pdf`. ottobot master d000e32 push, 허브 서브모듈 갱신 완료.
 
 **[2026-12-04] SMARS 하드웨어 구조(분해도) 카드** — `smars_web/twin/smars_console.html` 핀 연결 카드 앞에 추가(등각투상도, 분해↔조립 전환, 부품 11개, 조립 순서, Instructables·Thingiverse 참고). smars_web main c7c3105 push, 허브 서브모듈 갱신 완료. 두 분해도 모두 방향 화살표 없음(사용자 요청).
