@@ -114,19 +114,19 @@ window.HUB_FIRMWARE_MANIFEST = {
         "repo": "robot_dog",
         "url": "https://github.com/kgh-DaC/robot-dog.git",
         "path": "esp32-robot-dog-code-master/tools/servoInitPose",
-        "commit": "e0458cd051c159a7a0a6962dd9ed5b9cafc0b4e3",
-        "commitDate": "2026-11-28T16:28:31+09:00",
-        "head": "e0458cd051c159a7a0a6962dd9ed5b9cafc0b4e3",
+        "commit": "6bf0b23f0eaa4929431264eb70d8f73af7c58b05",
+        "commitDate": "2026-12-04T23:01:47+09:00",
+        "head": "6bf0b23f0eaa4929431264eb70d8f73af7c58b05",
         "dirty": false
       },
-      "built": "2026-11-28T07:30:46.426Z",
+      "built": "2026-12-04T14:04:45.951Z",
       "toolchain": {
         "arduinoCli": "1.5.1",
         "core": "esp32:esp32@3.3.12",
         "libraries": []
       },
       "size": {
-        "flash": 1160543,
+        "flash": 1187535,
         "flashMax": 1310720,
         "ram": 52124,
         "ramMax": 327680
@@ -162,8 +162,8 @@ window.HUB_FIRMWARE_MANIFEST = {
           "name": "app.bin",
           "kind": "bin",
           "address": 65536,
-          "size": 1160688,
-          "sha256": "590364b8b15375ec3bbc8712cac0c3411b43c4966dfd775ae89d79d021a8063c"
+          "size": 1187680,
+          "sha256": "3d96ae05c2c5dfca29270f1e37a4c8be33d70dae987a953e582a82c300e6ffa8"
         }
       ],
       "data": "hub/firmware/robotdog/firmware.data.js"
