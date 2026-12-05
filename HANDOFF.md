@@ -139,4 +139,4 @@ obot-hub-fwbuild |
 | 2026-12-01 | SMARS M3 부저 교재(끄기 명령 0, 경보 5회 후 끝) push(a211b07, 원래 a7f6a6d), 허브 서브모듈 갱신 |
 | 2026-12-01 | SMARS 3D 라인 센서를 뒤쪽(초음파 반대편)으로 이동, SMARS·Otto 시뮬레이션 프로그램 기본값을 열 때마다 기본 펌웨어로 — smars_web d887248, ottobot b9dcbd6 push, 허브 서브모듈 갱신 |
 | 2026-12-02 | SMARS 교재 설명 추가: M1 220Ω 이유(옴의 법칙), M4 ÷58 이유, M6 보레이트 개념 — smars_web 2bc7547 push(볼앤빔 ball-and-beam zealous-mendel 12540c9 push), 허브 서브모듈 갱신 |
-| 2026-12-06 | 로봇 개 메인 보드 PCB v3: 1차 제작 기판에서 뒤집혀 달린 MPU9250·INA219·Mini360(PS1, PS3)를 부품 면이 위로 오게 풋프린트·배선 수정, DRC 통과 — robot_dog 8050592(미push), 허브 서브모듈 갱신. robot_dog 웹 핀 카드 그림은 아직 v2 배치 |
+| 2026-12-06 | 로봇 개 메인 보드 PCB v3: 1차 제작 기판에서 뒤집혀 달린 MPU9250·INA219·Mini360(PS1, PS3)를 부품 면이 위로 오게 풋프린트·배선 수정, DRC 통과 — robot_dog 8050592(미push), 허브 서브모듈 갱신. 웹 핀 카드 그림도 v3로 고침(펌웨어 미업로드) |
