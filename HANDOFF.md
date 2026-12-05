@@ -140,3 +140,4 @@ obot-hub-fwbuild |
 | 2026-12-01 | SMARS 3D 라인 센서를 뒤쪽(초음파 반대편)으로 이동, SMARS·Otto 시뮬레이션 프로그램 기본값을 열 때마다 기본 펌웨어로 — smars_web d887248, ottobot b9dcbd6 push, 허브 서브모듈 갱신 |
 | 2026-12-02 | SMARS 교재 설명 추가: M1 220Ω 이유(옴의 법칙), M4 ÷58 이유, M6 보레이트 개념 — smars_web 2bc7547 push(볼앤빔 ball-and-beam zealous-mendel 12540c9 push), 허브 서브모듈 갱신 |
 | 2026-12-06 | 로봇 개 메인 보드 PCB v3: 1차 제작 기판에서 뒤집혀 달린 MPU9250·INA219·Mini360(PS1, PS3)를 부품 면이 위로 오게 풋프린트·배선 수정, DRC 통과 — robot_dog 8050592~c4313e0 push, 허브 서브모듈 갱신·push. 웹 핀 카드 그림도 v3로 고침(펌웨어 미업로드) |
+| 2026-12-06 | 로봇 개 새 보드(Wi-Fi `RobotDog-BA6D`, 공장 AT 펌웨어 구성이던 보드)에 펌웨어 c4313e0 전체 쓰기(네 조각) 후 정상 부팅, PCB에서 I2C 0x40·0x68 확인 — robot_dog f540977(미push). 새 보드라 서보 보정·IMU 영점·축 설정 다시 필요 |
